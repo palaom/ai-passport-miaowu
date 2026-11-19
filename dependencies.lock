@@ -1,0 +1,437 @@
+dependencies:
+  78/esp-ml307:
+    dependencies: []
+    source:
+      path: managed_components/78__esp-ml307
+      type: local
+    version: 3.7.4
+  78/esp-wifi-connect:
+    dependencies: []
+    source:
+      path: managed_components/78__esp-wifi-connect
+      type: local
+    version: 3.3.1
+  78/esp_lcd_nv3023:
+    dependencies: []
+    source:
+      path: managed_components/78__esp_lcd_nv3023
+      type: local
+    version: 1.0.1
+  78/uart-eth-modem:
+    dependencies: []
+    source:
+      path: managed_components/78__uart-eth-modem
+      type: local
+    version: 0.6.5
+  78/uart-uhci:
+    dependencies: []
+    source:
+      path: managed_components/78__uart-uhci
+      type: local
+    version: 0.3.3
+  78/xiaozhi-fonts:
+    dependencies: []
+    source:
+      path: managed_components/78__xiaozhi-fonts
+      type: local
+    version: 2.0.0
+  cube32esp/xpowerslib:
+    dependencies: []
+    source:
+      path: managed_components/cube32esp__xpowerslib
+      type: local
+    version: 0.3.3
+  espfriends/servo_dog_ctrl:
+    dependencies: []
+    source:
+      path: managed_components/espfriends__servo_dog_ctrl
+      type: local
+    version: 0.2.0
+  espressif/adc_battery_estimation:
+    dependencies: []
+    source:
+      path: managed_components/espressif__adc_battery_estimation
+      type: local
+    version: 0.2.2
+  espressif/bq27220:
+    dependencies: []
+    source:
+      path: managed_components/espressif__bq27220
+      type: local
+    version: 0.1.2
+  espressif/button:
+    dependencies: []
+    source:
+      path: managed_components/espressif__button
+      type: local
+    version: 4.2.1
+  espressif/cjson:
+    dependencies: []
+    source:
+      path: managed_components/espressif__cjson
+      type: local
+    version: 1.7.19~2
+  espressif/cmake_utilities:
+    dependencies: []
+    source:
+      path: managed_components/espressif__cmake_utilities
+      type: local
+    version: 0.5.0
+  espressif/dl_fft:
+    dependencies: []
+    source:
+      path: managed_components/espressif__dl_fft
+      type: local
+    version: 0.7.0
+  espressif/esp-dsp:
+    dependencies: []
+    source:
+      path: managed_components/espressif__esp-dsp
+      type: local
+    version: 1.8.0
+  espressif/esp-sr:
+    dependencies: []
+    source:
+      path: managed_components/espressif__esp-sr
+      type: local
+    version: 2.4.7
+  espressif/esp_audio_codec:
+    dependencies: []
+    source:
+      path: managed_components/espressif__esp_audio_codec
+      type: local
+    version: 2.5.0
+  espressif/esp_audio_effects:
+    dependencies: []
+    source:
+      path: managed_components/espressif__esp_audio_effects
+      type: local
+    version: 1.3.0~1
+  espressif/esp_codec_dev:
+    dependencies: []
+    source:
+      path: managed_components/espressif__esp_codec_dev
+      type: local
+    version: 1.6.2
+  espressif/esp_image_effects:
+    dependencies: []
+    source:
+      path: managed_components/espressif__esp_image_effects
+      type: local
+    version: 1.2.0
+  espressif/esp_io_expander:
+    dependencies: []
+    source:
+      path: managed_components/espressif__esp_io_expander
+      type: local
+    version: 1.2.1
+  espressif/esp_io_expander_tca9554:
+    dependencies: []
+    source:
+      path: managed_components/espressif__esp_io_expander_tca9554
+      type: local
+    version: 2.0.3
+  espressif/esp_io_expander_tca95xx_16bit:
+    dependencies: []
+    source:
+      path: managed_components/espressif__esp_io_expander_tca95xx_16bit
+      type: local
+    version: 2.0.2
+  espressif/esp_lcd_axs15231b:
+    dependencies: []
+    source:
+      path: managed_components/espressif__esp_lcd_axs15231b
+      type: local
+    version: 2.1.1
+  espressif/esp_lcd_co5300:
+    dependencies: []
+    source:
+      path: managed_components/espressif__esp_lcd_co5300
+      type: local
+    version: 2.2.0
+  espressif/esp_lcd_gc9a01:
+    dependencies: []
+    source:
+      path: managed_components/espressif__esp_lcd_gc9a01
+      type: local
+    version: 2.0.4
+  espressif/esp_lcd_ili9341:
+    dependencies: []
+    source:
+      path: managed_components/espressif__esp_lcd_ili9341
+      type: local
+    version: 2.1.0
+  espressif/esp_lcd_panel_io_additions:
+    dependencies: []
+    source:
+      path: managed_components/espressif__esp_lcd_panel_io_additions
+      type: local
+    version: 1.0.1~1
+  espressif/esp_lcd_spd2010:
+    dependencies: []
+    source:
+      path: managed_components/espressif__esp_lcd_spd2010
+      type: local
+    version: 2.0.0~1
+  espressif/esp_lcd_st77916:
+    dependencies: []
+    source:
+      path: managed_components/espressif__esp_lcd_st77916
+      type: local
+    version: 2.0.2
+  espressif/esp_lcd_st77922:
+    dependencies: []
+    source:
+      path: managed_components/espressif__esp_lcd_st77922
+      type: local
+    version: 2.0.2
+  espressif/esp_lcd_touch:
+    dependencies: []
+    source:
+      path: managed_components/espressif__esp_lcd_touch
+      type: local
+    version: 1.2.1
+  espressif/esp_lcd_touch_cst816s:
+    dependencies: []
+    source:
+      path: managed_components/espressif__esp_lcd_touch_cst816s
+      type: local
+    version: 1.1.2
+  espressif/esp_lcd_touch_ft5x06:
+    dependencies: []
+    source:
+      path: managed_components/espressif__esp_lcd_touch_ft5x06
+      type: local
+    version: 1.1.1
+  espressif/esp_lcd_touch_gt1151:
+    dependencies: []
+    source:
+      path: managed_components/espressif__esp_lcd_touch_gt1151
+      type: local
+    version: 1.1.1
+  espressif/esp_lcd_touch_gt911:
+    dependencies: []
+    source:
+      path: managed_components/espressif__esp_lcd_touch_gt911
+      type: local
+    version: 1.2.1
+  espressif/esp_lcd_touch_st7123:
+    dependencies: []
+    source:
+      path: managed_components/espressif__esp_lcd_touch_st7123
+      type: local
+    version: 1.0.2
+  espressif/esp_lvgl_port:
+    dependencies: []
+    source:
+      path: managed_components/espressif__esp_lvgl_port
+      type: local
+    version: 2.9.0
+  espressif/esp_mmap_assets:
+    dependencies: []
+    source:
+      path: managed_components/espressif__esp_mmap_assets
+      type: local
+    version: 1.4.0
+  espressif/esp_new_jpeg:
+    dependencies: []
+    source:
+      path: managed_components/espressif__esp_new_jpeg
+      type: local
+    version: 1.0.2
+  espressif/freetype:
+    dependencies: []
+    source:
+      path: managed_components/espressif__freetype
+      type: local
+    version: 2.14.3~1
+  espressif/gmf_fft:
+    dependencies: []
+    source:
+      path: managed_components/espressif__gmf_fft
+      type: local
+    version: 1.0.0
+  espressif/i2c_bus:
+    dependencies: []
+    source:
+      path: managed_components/espressif__i2c_bus
+      type: local
+    version: 1.5.2
+  espressif/iot_eth:
+    dependencies: []
+    source:
+      path: managed_components/espressif__iot_eth
+      type: local
+    version: 1.1.0
+  espressif/knob:
+    dependencies: []
+    source:
+      path: managed_components/espressif__knob
+      type: local
+    version: 1.1.0
+  espressif/led_strip:
+    dependencies: []
+    source:
+      path: managed_components/espressif__led_strip
+      type: local
+    version: 3.0.3
+  espressif/mdns:
+    dependencies: []
+    source:
+      path: managed_components/espressif__mdns
+      type: local
+    version: 1.13.1
+  espressif/mqtt:
+    dependencies: []
+    source:
+      path: managed_components/espressif__mqtt
+      type: local
+    version: 1.1.0
+  espressif/servo:
+    dependencies: []
+    source:
+      path: managed_components/espressif__servo
+      type: local
+    version: 1.0.0
+  espressif2022/esp_emote_assets:
+    dependencies: []
+    source:
+      path: managed_components/espressif2022__esp_emote_assets
+      type: local
+    version: 0.1.2
+  espressif2022/esp_emote_expression:
+    dependencies: []
+    source:
+      path: managed_components/espressif2022__esp_emote_expression
+      type: local
+    version: 1.0.2
+  espressif2022/esp_emote_gfx:
+    dependencies: []
+    source:
+      path: managed_components/espressif2022__esp_emote_gfx
+      type: local
+    version: 3.0.5
+  espressif2022/image_player:
+    dependencies: []
+    source:
+      path: managed_components/espressif2022__image_player
+      type: local
+    version: 1.1.1
+  idf:
+    source:
+      type: idf
+    version: 6.1.0
+  laride/heatshrink:
+    dependencies: []
+    source:
+      path: managed_components/laride__heatshrink
+      type: local
+    version: 0.4.1
+  lvgl/lvgl:
+    dependencies: []
+    source:
+      path: managed_components/lvgl__lvgl
+      type: local
+    version: 9.5.0
+  m5stack/m5ioe1:
+    dependencies: []
+    source:
+      path: managed_components/m5stack__m5ioe1
+      type: local
+    version: 1.0.9
+  m5stack/m5pm1:
+    dependencies: []
+    source:
+      path: managed_components/m5stack__m5pm1
+      type: local
+    version: 1.0.7
+  tny-robotics/sh1106-esp-idf:
+    dependencies: []
+    source:
+      path: managed_components/tny-robotics__sh1106-esp-idf
+      type: local
+    version: 1.0.2
+  waveshare/custom_io_expander_ch32v003:
+    dependencies: []
+    source:
+      path: managed_components/waveshare__custom_io_expander_ch32v003
+      type: local
+    version: 2.0.0
+  waveshare/esp_lcd_sh8601:
+    dependencies: []
+    source:
+      path: managed_components/waveshare__esp_lcd_sh8601
+      type: local
+    version: 1.0.2
+  waveshare/esp_lcd_touch_cst9217:
+    dependencies: []
+    source:
+      path: managed_components/waveshare__esp_lcd_touch_cst9217
+      type: local
+    version: 1.0.4
+direct_dependencies:
+- 78/esp-ml307
+- 78/esp-wifi-connect
+- 78/esp_lcd_nv3023
+- 78/uart-eth-modem
+- 78/uart-uhci
+- 78/xiaozhi-fonts
+- cube32esp/xpowerslib
+- espfriends/servo_dog_ctrl
+- espressif/adc_battery_estimation
+- espressif/bq27220
+- espressif/button
+- espressif/cjson
+- espressif/cmake_utilities
+- espressif/dl_fft
+- espressif/esp-dsp
+- espressif/esp-sr
+- espressif/esp_audio_codec
+- espressif/esp_audio_effects
+- espressif/esp_codec_dev
+- espressif/esp_image_effects
+- espressif/esp_io_expander
+- espressif/esp_io_expander_tca9554
+- espressif/esp_io_expander_tca95xx_16bit
+- espressif/esp_lcd_axs15231b
+- espressif/esp_lcd_co5300
+- espressif/esp_lcd_gc9a01
+- espressif/esp_lcd_ili9341
+- espressif/esp_lcd_panel_io_additions
+- espressif/esp_lcd_spd2010
+- espressif/esp_lcd_st77916
+- espressif/esp_lcd_st77922
+- espressif/esp_lcd_touch
+- espressif/esp_lcd_touch_cst816s
+- espressif/esp_lcd_touch_ft5x06
+- espressif/esp_lcd_touch_gt1151
+- espressif/esp_lcd_touch_gt911
+- espressif/esp_lcd_touch_st7123
+- espressif/esp_lvgl_port
+- espressif/esp_mmap_assets
+- espressif/esp_new_jpeg
+- espressif/freetype
+- espressif/gmf_fft
+- espressif/i2c_bus
+- espressif/iot_eth
+- espressif/knob
+- espressif/led_strip
+- espressif/mdns
+- espressif/mqtt
+- espressif/servo
+- espressif2022/esp_emote_assets
+- espressif2022/esp_emote_expression
+- espressif2022/esp_emote_gfx
+- espressif2022/image_player
+- idf
+- laride/heatshrink
+- lvgl/lvgl
+- m5stack/m5ioe1
+- m5stack/m5pm1
+- tny-robotics/sh1106-esp-idf
+- waveshare/custom_io_expander_ch32v003
+- waveshare/esp_lcd_sh8601
+- waveshare/esp_lcd_touch_cst9217
+manifest_hash: 4a3a273c59bb5e27a0d4e92647ee66f59724fd5f0dbfc547328981a186f22f6a
+target: esp32c3
+version: 3.0.0

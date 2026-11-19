@@ -1,32 +1,36 @@
-# Prerequisites
-*.d
+# ESP-IDF build outputs
+build/
+build_*/
+*.elf
+*.map
+*.hex
+sdkconfig.old
+sdkconfig.ci
 
-# Compiled Object files
-*.slo
-*.lo
-*.o
-*.obj
+# Firmware binaries: ignore all, but keep the generated assets required by the build
+*.bin
+!prebuilt/generated_assets.bin
 
-# Precompiled Headers
-*.gch
-*.pch
+# ESP-IDF component manager cache
+managed_components/
+dependencies.lock.reference
 
-# Compiled Dynamic libraries
-*.so
-*.dylib
-*.dll
+# PlatformIO / IDE / OS
+.pio/
+.pioenvs/
+.vscode/
+.idea/
+.DS_Store
+__pycache__/
+*.pyc
 
-# Fortran module files
-*.mod
-*.smod
+# Release packages and archives
+发布/
+*.zip
+*.sha256
 
-# Compiled Static libraries
-*.lai
-*.la
-*.a
-*.lib
-
-# Executables
-*.exe
-*.out
-*.app
+# Local secrets
+secrets.h
+*.env
+*.pem
+*.key

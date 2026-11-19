@@ -1,0 +1,17 @@
+# ESP-IDF Partition Table
+# Name,   Type, SubType, Offset,  Size, Flags
+# nvs 由 16KB 扩到 32KB：日程整份是一个 blob，16KB 分区超过约 7~8KB 就写不进去。
+# 起始偏移保持 0x9000 不动 —— 设备上升级时前半段旧数据原样还在，能保住 WiFi 配置；
+# otadata / phy_init 顺着挪到 0x10000 之后的空闲段（ota_0 从 0x20000 开始，不会撞）
+nvs,      data, nvs,     0x9000,    0x8000,
+otadata,  data, ota,     0x11000,    0x2000,
+phy_init, data, phy,     0x13000,    0x1000,
+# 备注单独放一块 32KB：A/B 各 16KB，裸块 + CRC。plan 那边只有 7,168B 常驻缓冲，
+# 备注跟着 plan 走会把整包顶满，所以从 0x14000 这段一直空着的 48KB 里切出来
+mwnote,   data, 0x41,    0x14000,    0x8000,
+ota_0,    app,  ota_0,   0x20000,   0x2f0000,
+ota_1,    app,  ota_1,   ,          0x2f0000,
+# assets 由 2MB 收到 1.75MB（内容实占 1.26MB，余 570KB 留给以后唤醒词）
+# 腾出的 256KB 给日程专用：A/B 双槽各 128KB，裸块写 + CRC，掉电可回退
+assets,   data, spiffs,  0x600000,  0x1C0000,
+mwdata,   data, 0x40,    0x7C0000,  0x40000,
