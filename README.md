@@ -1,3 +1,5 @@
+> 语言：[中文](README.md) · [English](README.en.md)
+
 # 今日喵务 · AI Passport
 
 一个运行在 **ESP32-C3 AI Passport** 硬件上的桌面日程与任务助手。
