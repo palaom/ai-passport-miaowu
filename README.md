@@ -1,32 +1,33 @@
-> 语言：[中文](README.md) · [English](README.en.md)
+> Language: [English](README.md) · [中文](README.ch.md)
 
-# 今日喵务 · AI Passport
+# Meow Passport · AI Passport (今日喵务)
 
-一个运行在 **ESP32-C3 AI Passport** 硬件上的桌面日程与任务助手。
+A desktop schedule and task assistant running on **ESP32-C3 AI Passport** hardware.
 
-它不是小智官方项目，而是基于开源项目 `78/xiaozhi-esp32` 的二次开发版本，重点把语音 AI 和本地日程管理做成了一个可以日常放在桌面使用的小设备。
+It is not an official xiaozhi project; it is a secondary development based on the open-source `78/xiaozhi-esp32`, focused on turning voice AI and local schedule management into a small device for everyday desktop use.
 
-## 功能
+## Features
 
-- **语音记任务**：通过语音对话添加、修改、删除日程，支持 MCP 工具调用
-- **本地离线存储**：任务、标签、设置保存在设备本地，断网也能查看和操作
-- **网页后台**：连接设备 IP 后可管理任务、查看状态、扫描并保存 WiFi
-- **WiFi 免密直连**：后台保存过的网络，设备端带 `*` 标记，点击直接连接，不再重复输入密码
-- **密码保护**：设备端 WiFi 密码页只显示掩码，不明文回显
-- **低功耗息屏**：按最后交互时间计时息屏，支持按键唤醒
-- **OTA 升级**：支持设备端 OTA 更新
-- **AI Passport 板级适配**：针对 ESP32-C3 + 8MB Flash + 触摸屏/按键/电池的硬件配置
+- **Voice task capture**: add, modify and delete schedules through voice dialogue; supports MCP tool calls.
+- **Local offline storage**: tasks, tags and settings are saved on the device; you can view and operate them even when offline.
+- **Web admin**: connect to the device IP to manage tasks, view status, and scan and save Wi‑Fi.
+- **Wi‑Fi quick reconnect**: networks saved in the backend are marked with `*` on the device; tap to connect directly, no repeated password entry.
+- **Password protection**: the Wi‑Fi password page on the device shows masks only, no plaintext echo.
+- **Low-power screen-off**: screen off timed by the last interaction; key wake supported.
+- **OTA upgrade**: in-device OTA updates supported.
+- **AI Passport board adaptation**: tuned for the ESP32-C3 + 8MB Flash + touchscreen / buttons / battery hardware configuration.
 
-## 硬件与环境
+## Hardware and Environment
 
-- 芯片：ESP32-C3
-- Flash：8MB
-- 开发框架：ESP-IDF **v6.1**
-- 目标板型：`FOLOTOY_AI_PASSPORT`
-- 显示、触摸、音频、电池等外设按 AI Passport 板级配置
+- Chip: ESP32-C3
+- Flash: 8MB
+- Framework: ESP-IDF **v6.1**
+- Target board: `FOLOTOY_AI_PASSPORT`
+- Display, touch, audio, battery and other peripherals follow the AI Passport board configuration.
 
-## 编译
+## Build
 
 ```bash
 idf.py set-target esp32c3
 idf.py build
+```
